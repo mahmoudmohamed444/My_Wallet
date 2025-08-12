@@ -1,0 +1,1 @@
+Place a forex animation GIF or MP4 here named 'forex_animation.gif' (or edit index.php to change path).
